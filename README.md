@@ -44,7 +44,7 @@ Settings are preserved across updates.
 
 ## License
 
-Readout is distributed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). It may be used and shared freely for noncommercial purposes, such as personal use, study, research, and use by noncommercial organizations. Commercial use is not permitted.
+Readout is distributed under the [PolyForm Perimeter License 1.0.0](LICENSE.md). It may be used and shared freely for any purpose, including commercial use. The one exception: you may not use Readout to provide others a product that competes with it.
 
 Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
