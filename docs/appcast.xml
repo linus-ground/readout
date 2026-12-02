@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Readout 0.4.0</title>
+      <pubDate>Wed, 02 Dec 2026 04:30:28 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A new Chip section in the panel shows your chip&#x27;s name, how much memory the GPU can use, the number of Neural Engine cores, and the thermal state (Normal, Elevated, High, or Critical), along with Low Power Mode when it&#x27;s on. It appears only in the panel, not in the menu bar.</li><li>These values come only from documented macOS APIs. The chip details are read once, and the thermal state updates only when macOS reports a change, so Readout stays light.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.4.0/Readout-0.4.0.dmg" length="1219008" type="application/octet-stream" sparkle:edSignature="zrGK8F98Ug28YTx7r48vsAMjgXTeVdftEeneDGV3mIa0+XxBznz0F4Nep4JCBc9nFxRM0/9znkOKhCqD2VAsCQ=="/>
+    </item>
+    <item>
       <title>Readout 0.3.1</title>
       <pubDate>Sun, 29 Nov 2026 16:48:08 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
