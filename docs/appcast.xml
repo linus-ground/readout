@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Readout 0.4.1</title>
+      <pubDate>Fri, 04 Dec 2026 15:32:51 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Fixed: the power reading could show 0 W, or far too little, when macOS failed to take some of its once-a-second power measurements. Readout now averages only the measurements that succeeded.</li><li>If macOS can&#x27;t measure power for a while, Readout keeps showing the last good value for up to 5 minutes, then shows &quot;—&quot; with a note that macOS can&#x27;t read it right now.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.4.1/Readout-0.4.1.dmg" length="1219480" type="application/octet-stream" sparkle:edSignature="fejIY3DY39AQ15eVJkY7o3CdK7Oj+qnpgzKftGhB2kC1uA16n4InJnh5BF7VZ6EWew2oT/8SV2ONigvlDEn/CQ=="/>
+    </item>
+    <item>
       <title>Readout 0.4.0</title>
       <pubDate>Wed, 02 Dec 2026 04:30:28 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
