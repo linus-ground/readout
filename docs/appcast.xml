@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Readout 0.4.3</title>
+      <pubDate>Sat, 05 Dec 2026 07:50:19 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>The Chip section now shows GPU usage (with a bar) and GPU memory: how much memory apps have set aside for the GPU, out of the GPU&#x27;s memory limit. It&#x27;s handy for seeing how much a local AI model is holding. Hover over GPU memory to see how much of it is in active use. These values update every 3 seconds while the panel is open and are not shown in the menu bar.</li><li>GPU usage and GPU memory come from the same system statistics Activity Monitor uses, which Apple doesn&#x27;t document. If a future macOS changes them, Readout shows the GPU memory limit instead.</li><li>The power reading now stays on the last 1-minute average between macOS updates, instead of switching to an instant value for most of each minute.</li><li>Fixed: the power reading could stay on &quot;Measuring…&quot; if the first reading failed.</li><li>The memory tile now shows swap usage when it&#x27;s 100 MB or more.</li><li>The network list now counts traffic per connection on the same network interfaces as the tile, so its numbers line up much more closely with the total.</li><li>If process details can&#x27;t be read, the list keeps the last results and says it&#x27;s retrying, instead of going blank.</li><li>Disk readings no longer delay the other metrics when a drive is slow to respond.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.4.3/Readout-0.4.3.dmg" length="1234768" type="application/octet-stream" sparkle:edSignature="Hev8bamYhCI0qhpohD5Kc9wg56hQcMcOIS6hAY/v522ZuYIzCVmf2ragyyr7rWXJamDFtBpb0Sj00vDSrJ8hBg=="/>
+    </item>
+    <item>
       <title>Readout 0.4.1</title>
       <pubDate>Fri, 04 Dec 2026 15:32:51 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
