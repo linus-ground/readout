@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Readout 0.4.4</title>
+      <pubDate>Fri, 25 Dec 2026 05:44:02 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Fixed: a nearly full disk could show 100% while it still had free space (for example, a 7 TB disk with 32 GB left). Every percentage now shows 100% only when it&#x27;s really full and 0% only when it&#x27;s really zero.</li><li>Fixed: network speed could drop to 0 or read far too low during large transfers or with long refresh intervals. macOS gives apps a counter that starts over every 4 GiB, so Readout now reads the full counter instead.</li><li>Sizes and speeds now move up to the next unit when they round to 1000, so you see &quot;1.0 TB&quot; instead of &quot;1000 GB&quot;.</li><li>If a disk&#x27;s free space can&#x27;t be read, Readout shows &quot;—&quot; instead of 100%.</li><li>The GPU memory limit now shows one decimal place, to match the amount in use.</li><li>Menu bar metrics now update as soon as the display wakes, instead of waiting for the next refresh.</li><li>Changing the network volumes setting while disks are being read now takes effect right away.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.4.4/Readout-0.4.4.dmg" length="1235420" type="application/octet-stream" sparkle:edSignature="5uS1556oQM1b6noRl4kkCqZ515BMTqvmBQTwxfq1clI0S3iG2/aTzSVObfFJINjG3KTpX8n61BaycKj6BbObDA=="/>
+    </item>
+    <item>
       <title>Readout 0.4.3</title>
       <pubDate>Sat, 05 Dec 2026 07:50:19 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<ul><li>The panel fills in faster: CPU and network now appear in about 0.2 seconds (was about 0.5), and disks are read about five times faster.</li><li>Readout now also pauses its background readings while another user is logged in (fast user switching), in addition to sleep and display sleep.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.1.1/Readout-0.1.1.dmg" length="1095436" type="application/octet-stream" sparkle:edSignature="D+Low3eRjECiOvae7E3Ht5nGbbFKJyoHSo+H9krjPzOg4QVYL4Qs9/8SAMZESDl3K8kTimeeiMwBbpm0c1lZDA=="/>
-    </item>
-    <item>
-      <title>Readout 0.1.0</title>
-      <pubDate>Wed, 25 Nov 2026 08:49:15 GMT</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>First release.</li><li>Menu bar icon with a panel showing CPU, memory, network, power, and every mounted disk with its free space.</li><li>Metrics mode: show CPU, memory, network, and power directly in the menu bar, in the order you choose.</li><li>Refresh interval from 30 seconds to 15 minutes; nothing is read in the background in icon-only mode.</li><li>Automatic update checks (once a day) with Sparkle; check manually from the right-click menu or Settings.</li><li>Korean and English (choose in Settings).</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/readout/releases/download/v0.1.0/Readout-0.1.0.dmg" length="1094568" type="application/octet-stream" sparkle:edSignature="fL8ZtJQ2YjpkI+jGhb0WfeLbhf12skGEtsSLib0Aw4dtCPrxVEBGajWSbtw4L1GHZW31HjwTDqt48SPbW+imAg=="/>
     </item>
   </channel>
 </rss>
